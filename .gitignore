@@ -1,5 +1,7 @@
 # large source video — keep out of git; compress and add an exception when ready
 *.mp4
+# exception: the compressed 12s web loop ships; the 22MB source stays ignored
+!assets/hero-bg.mp4
 *.mov
 *.mkv
 .DS_Store
