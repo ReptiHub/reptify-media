@@ -523,7 +523,7 @@ body:has(.hero--grey) .nav:not(.scrolled) .btn-box span { background: var(--pape
   min-width: 0;
   /* only max-width transitions here — transform/opacity belong solely to the letter-bump
      keyframe animation below; declaring both was two systems fighting over the same properties */
-  transition: max-width 0.5s cubic-bezier(0.36, 0, 0.66, -0.1);
+  transition: max-width 0.42s cubic-bezier(0.4, 0, 0.2, 1);
 }
 @keyframes letter-bump {
   0%   { transform: scaleX(1) scaleY(1); opacity: 1; }
@@ -560,7 +560,7 @@ body:has(.hero--grey) .nav:not(.scrolled) .btn-box span { background: var(--pape
    width are set live by main.js once REPTIFY's real rendered width is known. */
 .wm-final-media {
   opacity: 0;
-  transition: opacity 0.4s ease;
+  transition: opacity 0.9s cubic-bezier(0.2, 0.6, 0.4, 0.95);
 }
 .hero-wordmark.media-revealed .wm-final-media {
   opacity: 0.85;

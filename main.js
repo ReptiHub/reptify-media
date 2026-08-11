@@ -162,8 +162,8 @@ function runWordmarkIntro() {
     el.style.transitionDelay = d; // staggers the max-width collapse (layout reflow)
     el.style.animationDelay = d;  // staggers the bump-and-dissolve keyframe (visual)
   });
-  stagger(sq1, 100);
-  stagger(sq2, 120);
+  stagger(sq1, 80);
+  stagger(sq2, 100);
 
   // dissolves a group of letters by writing max-width and the bump animation directly
   // (inline style change, not a CSS class toggle — animates through the .transition rule)
@@ -197,49 +197,49 @@ function runWordmarkIntro() {
 
   setTimeout(() => { // R E S E N dissolve quickly
     dissolve(sq1);
-  }, 800);
+  }, 820);
 
   setTimeout(() => { // EDIFY slides in from behind REPT
     edify.classList.add('reveal');
     edify.style.transition = `transform 0.5s ${EASE_OUT}`;
     edify.style.transform = 'translateX(0)';
-  }, 1400);
+  }, 1650);
 
   setTimeout(() => { // E D dissolve — I F Y reflow left to dock, forming REPTIFY
     dissolve(sq2);
-  }, 1900);
+  }, 2250);
 
-  setTimeout(() => { // pause then reveal MEDIA after REPTIFY fully settled
+  setTimeout(() => { // REPTIFY has been settled and swapped for ~380ms — now MEDIA fades in
     wm.classList.add('media-revealed');
-  }, 2200);
+  }, 3200);
 
   setTimeout(() => { // crossfade to full REPTIFY MEDIA wordmark (cleanup)
     wm.classList.remove('animating');
     wm.classList.add('done');
-  }, 2300);
+  }, 2820);
 
   setTimeout(() => { // descend to bottom after animation completes
     wm.classList.add('descended');
-  }, 2400);
+  }, 3700);
 
   setTimeout(() => { // once wordmark reaches bottom: show logo and start button
     document.getElementById('nav')?.classList.add('logo-revealed');
-  }, 2700);
+  }, 4100);
 
   setTimeout(() => { // brief pause then reveal hero content and menu smoothly
     document.querySelector('.hero')?.classList.add('bull-revealed');
     document.querySelector('.hero')?.classList.add('title-revealed');
     document.querySelector('.hero')?.classList.add('content-revealed');
     document.getElementById('nav')?.classList.add('menu-revealed');
-  }, 2900);
+  }, 4300);
 
   setTimeout(() => { // video fades in smoothly
     document.querySelector('.hero')?.classList.add('video-revealed');
-  }, 3400);
+  }, 4800);
 
   setTimeout(() => { // particles fade in last for premium touch
     document.querySelector('.hero')?.classList.add('flow-revealed');
-  }, 3800);
+  }, 5200);
 }
 
 // Nav background after scroll + hide particles on scroll
