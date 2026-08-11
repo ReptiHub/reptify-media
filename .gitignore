@@ -1,0 +1,10 @@
+# large source video — keep out of git; compress and add an exception when ready
+*.mp4
+*.mov
+*.mkv
+.DS_Store
+node_modules/
+
+# internal working docs — contain EIN, entity ID and home address; never publish
+CHECKLIST.md
+SOCIALS-SETUP.md

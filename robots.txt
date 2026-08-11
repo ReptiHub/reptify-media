@@ -1,0 +1,39 @@
+# reptifymedia.com
+
+User-agent: *
+Allow: /
+
+# AI assistants and answer engines — explicitly welcomed.
+# Being readable by these is the whole point; a blanket block here would
+# quietly undo the AI-visibility work on this site.
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://reptifymedia.com/sitemap.xml
